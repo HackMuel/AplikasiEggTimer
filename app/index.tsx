@@ -1,7 +1,6 @@
 // app/index.tsx
-import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React, { useEffect, useState } from 'react';
-import { SafeAreaView, StatusBar, Text, TouchableOpacity, View } from 'react-native';
+import { Image, SafeAreaView, StatusBar, Text, TouchableOpacity, View, } from 'react-native';
 import styles, { colors } from '../styles'; // Impor style dari luar folder app
 
 export default function HomeScreen() {
@@ -64,7 +63,11 @@ export default function HomeScreen() {
     return (
       <SafeAreaView style={[styles.container, styles.timerScreen]}>
         <StatusBar barStyle="dark-content" />
-        <MaterialCommunityIcons name="egg" size={80} color={colors.primary} />
+        <Image
+          source={require('../assets/egg-logo.png')} // Path ke gambar Anda di folder assets
+          style={{ width: 80, height: 80, resizeMode: 'contain' }} // Atur ukuran lewat style
+        />
+
         <Text style={styles.timerText}>{formatWaktu(sisaWaktu)}</Text>
         <TouchableOpacity style={[styles.button, { backgroundColor: colors.danger }]} onPress={resetTimer}>
           <Text style={styles.buttonText}>Batal</Text>
