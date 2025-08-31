@@ -64,8 +64,8 @@ export default function HomeScreen() {
       <SafeAreaView style={[styles.container, styles.timerScreen]}>
         <StatusBar barStyle="dark-content" />
         <Image
-          source={require('../assets/egg-logo.png')} // Path ke gambar Anda di folder assets
-          style={{ width: 80, height: 80, resizeMode: 'contain' }} // Atur ukuran lewat style
+          source={require('../assets/egg-logo.png')}
+          style={{ width: 80, height: 80 }}
         />
 
         <Text style={styles.timerText}>{formatWaktu(sisaWaktu)}</Text>
