@@ -64,7 +64,7 @@ export default function HomeScreen() {
       <SafeAreaView style={[styles.container, styles.timerScreen]}>
         <StatusBar barStyle="dark-content" />
         <Image
-          source={require('../assets/egg-logo.png')}
+          source={require('../assets/images/egg-logo.png')}
           style={{ width: 80, height: 80 }}
         />
 
